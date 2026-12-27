@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Environment & Database
+.env
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated ML outputs (uncomment if you want to exclude large artifacts)
+# models/*.joblib
+# datasets/processed_landslide_dataset.csv
+# datasets/location_telemetry_index.json
+
+# Uploads
+uploads/cracks/*
+!uploads/cracks/.gitkeep
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*

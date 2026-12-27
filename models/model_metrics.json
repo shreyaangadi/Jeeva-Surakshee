@@ -1,0 +1,107 @@
+{
+  "dataset_rows": 2900,
+  "train_rows": 2320,
+  "test_rows": 580,
+  "positive_rate": 0.5,
+  "xgboost": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "roc_auc": 1.0,
+    "confusion_matrix": [
+      [
+        290,
+        0
+      ],
+      [
+        0,
+        290
+      ]
+    ]
+  },
+  "random_forest": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "roc_auc": 1.0,
+    "confusion_matrix": [
+      [
+        290,
+        0
+      ],
+      [
+        0,
+        290
+      ]
+    ]
+  },
+  "ensemble_blended": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "roc_auc": 1.0,
+    "confusion_matrix": [
+      [
+        290,
+        0
+      ],
+      [
+        0,
+        290
+      ]
+    ]
+  },
+  "top_features": [
+    {
+      "feature": "movement_type_Stable",
+      "importance": 0.6694
+    },
+    {
+      "feature": "material_involved_Mixed Soil",
+      "importance": 0.3306
+    },
+    {
+      "feature": "latitude",
+      "importance": 0.0
+    },
+    {
+      "feature": "longitude",
+      "importance": 0.0
+    },
+    {
+      "feature": "month",
+      "importance": 0.0
+    },
+    {
+      "feature": "is_monsoon",
+      "importance": 0.0
+    },
+    {
+      "feature": "weekly_rainfall",
+      "importance": 0.0
+    },
+    {
+      "feature": "monthly_rainfall",
+      "importance": 0.0
+    },
+    {
+      "feature": "soil_moisture_average",
+      "importance": 0.0
+    },
+    {
+      "feature": "historical_slide_count",
+      "importance": 0.0
+    },
+    {
+      "feature": "historical_slide_density",
+      "importance": 0.0
+    },
+    {
+      "feature": "nearest_slide_distance",
+      "importance": 0.0
+    }
+  ]
+}
